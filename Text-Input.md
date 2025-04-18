@@ -25,7 +25,7 @@ A reusable, styled input field component integrated with `react-hook-form`, with
 
 ```tsx
 import { useForm } from 'react-hook-form';
-import TextInput from './components/TextInput';
+import {TextInput} from "elite-native";
 
 export default function LoginForm() {
   const { control, handleSubmit } = useForm();
@@ -37,10 +37,10 @@ export default function LoginForm() {
   return (
     <TextInput
       control={control}
-      name="email"
-      label="Email Address"
-      placeholder="Enter your email"
-      validationRules={{ required: 'Email is required' }}
+      name="name"
+      label="Name"
+      placeholder="Enter your name"
+      validationRules={{ required: 'Name is required' }}
     />
   );
 }
@@ -93,20 +93,5 @@ You can add icons or any React node to the left or right side of the input.
   rightContent={<Icon name="clear" onPress={clearInput} />}
 />
 ```
-
----
-
-## 📁 File Location
-
-`components/TextInput.tsx`
-
----
-
-## 📦 Dependencies
-
-- `react`
-- `react-native`
-- `react-hook-form`
-- `prop-types`
 
 ---
