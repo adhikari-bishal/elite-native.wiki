@@ -1,5 +1,3 @@
-# CheckboxGroup Component
-
 A customizable checkbox group component for React Native forms using `react-hook-form`. It supports horizontal and vertical layouts, alignment customization, and validation support.
 
 ---
