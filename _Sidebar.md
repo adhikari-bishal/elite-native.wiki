@@ -1,6 +1,6 @@
 ## 📌 Buttons
 - [Button](https://github.com/adhikari-bishal/elite-native/wiki/Button)
-- [Floating Action Button](https://github.com/adhikari-bishal/elite-native/wiki/buttons/FloatingActionButton)
+- [Floating Action Button](https://github.com/adhikari-bishal/elite-native/wiki/Floating-Action-Button)
 - [Expandable FAB](https://github.com/adhikari-bishal/elite-native/wiki/Expandable-FAB)
 - [FAB Group](https://github.com/adhikari-bishal/elite-native/wiki/FAB-Group)
 
