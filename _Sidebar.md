@@ -1,5 +1,8 @@
 ## 📌 Buttons
 - [Button](https://github.com/adhikari-bishal/elite-native/wiki/Button)
+- [Floating Action Button](https://github.com/adhikari-bishal/elite-native/wiki/buttons/FloatingActionButton)
+- [Expandable FAB](https://github.com/adhikari-bishal/elite-native/wiki/Expandable-FAB)
+- [FAB Group](https://github.com/adhikari-bishal/elite-native/wiki/FAB-Group)
 
 ## 📌 Form Components
 - [Checkbox Group](https://github.com/adhikari-bishal/elite-native/wiki/Checkbox-Group)
