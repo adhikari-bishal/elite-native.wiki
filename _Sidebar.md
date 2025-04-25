@@ -9,3 +9,6 @@
 - [Number Input](https://github.com/adhikari-bishal/elite-native/wiki/NumberInput)
 - [Radio Button](https://github.com/adhikari-bishal/elite-native/wiki/Radio-Button)
 - [Text Input](https://github.com/adhikari-bishal/elite-native/wiki/TextInput)
+
+## 📌 Modals
+- [Alert Modal](https://github.com/adhikari-bishal/elite-native/wiki/Alert-Modal)
