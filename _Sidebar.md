@@ -5,6 +5,9 @@
 - [Expandable FAB](https://github.com/adhikari-bishal/elite-native/wiki/Expandable-FAB)
 - [FAB Group](https://github.com/adhikari-bishal/elite-native/wiki/FAB-Group)
 
+## 📌 Carousels
+- [Carousel](https://github.com/adhikari-bishal/elite-native/wiki/Carousel)
+
 ## 📌 Form Components
 - [Checkbox Group](https://github.com/adhikari-bishal/elite-native/wiki/Checkbox-Group)
 - [Number Input](https://github.com/adhikari-bishal/elite-native/wiki/NumberInput)
