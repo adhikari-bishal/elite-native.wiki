@@ -13,3 +13,6 @@
 
 ## 📌 Modals
 - [Alert Modal](https://github.com/adhikari-bishal/elite-native/wiki/Alert-Modal)
+
+## 📌 Selectors
+- [Color Selector](https://github.com/adhikari-bishal/elite-native/wiki/Color-Selector)

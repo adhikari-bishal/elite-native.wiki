@@ -1,4 +1,4 @@
-# ColorSelector Component
+# Color Selector
 
 The `ColorSelector` component is a customizable color picker built with React Native. It allows users to select a color from a predefined list and optionally shows a selected icon.
 
