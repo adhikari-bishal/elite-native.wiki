@@ -18,7 +18,7 @@
 ```tsx
 import React, { useState } from "react";
 import { Text } from "react-native";
-import AlertModal from "your-package-name/components/AlertModal";
+import { AlertModal } from "elite-native";
 
 const ExampleScreen = () => {
   const [visible, setVisible] = useState(false);
