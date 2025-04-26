@@ -15,6 +15,9 @@
 - [Radio Button](https://github.com/adhikari-bishal/elite-native/wiki/Radio-Button)
 - [Text Input](https://github.com/adhikari-bishal/elite-native/wiki/TextInput)
 
+## 📌 Loaders
+- [Fullscreen Loader](https://github.com/adhikari-bishal/elite-native/wiki/Full-Screen-Loader)
+
 ## 📌 Modals
 - [Alert Modal](https://github.com/adhikari-bishal/elite-native/wiki/Alert-Modal)
 
