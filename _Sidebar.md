@@ -4,6 +4,7 @@
 - [Floating Action Button](https://github.com/adhikari-bishal/elite-native/wiki/Floating-Action-Button)
 - [Expandable FAB](https://github.com/adhikari-bishal/elite-native/wiki/Expandable-FAB)
 - [FAB Group](https://github.com/adhikari-bishal/elite-native/wiki/FAB-Group)
+- [Text Button](https://github.com/adhikari-bishal/elite-native/wiki/Text-Button)
 
 ## 📌 Carousels
 - [Carousel](https://github.com/adhikari-bishal/elite-native/wiki/Carousel)
