@@ -1,16 +1,18 @@
 ## 📌 Buttons
 - [Button](https://github.com/adhikari-bishal/elite-native/wiki/Button)
 - [Counter Button](https://github.com/adhikari-bishal/elite-native/wiki/Counter-Button)
-- [Floating Action Button](https://github.com/adhikari-bishal/elite-native/wiki/Floating-Action-Button)
 - [Expandable FAB](https://github.com/adhikari-bishal/elite-native/wiki/Expandable-FAB)
 - [FAB Group](https://github.com/adhikari-bishal/elite-native/wiki/FAB-Group)
+- [Floating Action Button](https://github.com/adhikari-bishal/elite-native/wiki/Floating-Action-Button)
 - [Text Button](https://github.com/adhikari-bishal/elite-native/wiki/Text-Button)
 
 ## 📌 Carousels
 - [Carousel](https://github.com/adhikari-bishal/elite-native/wiki/Carousel)
 
 ## 📌 Form Components
+- [Checkbox](https://github.com/adhikari-bishal/elite-native/wiki/Checkbox)
 - [Checkbox Group](https://github.com/adhikari-bishal/elite-native/wiki/Checkbox-Group)
+- [Date Picker](https://github.com/adhikari-bishal/elite-native/wiki/Date-Picker)
 - [Number Input](https://github.com/adhikari-bishal/elite-native/wiki/NumberInput)
 - [Radio Button](https://github.com/adhikari-bishal/elite-native/wiki/Radio-Button)
 - [Text Input](https://github.com/adhikari-bishal/elite-native/wiki/TextInput)
