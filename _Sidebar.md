@@ -15,7 +15,7 @@
 - [Date Picker](https://github.com/adhikari-bishal/elite-native/wiki/Date-Picker)
 - [Number Input](https://github.com/adhikari-bishal/elite-native/wiki/NumberInput)
 - [Radio Button](https://github.com/adhikari-bishal/elite-native/wiki/Radio-Button)
-- [Text Input](https://github.com/adhikari-bishal/elite-native/wiki/TextInput)
+- [Text Input](https://github.com/adhikari-bishal/elite-native/wiki/Text-Input)
 
 ## 📌 Loaders
 - [Fullscreen Loader](https://github.com/adhikari-bishal/elite-native/wiki/Full-Screen-Loader)
