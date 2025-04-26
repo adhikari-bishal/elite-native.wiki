@@ -16,6 +16,7 @@
 - [Number Input](https://github.com/adhikari-bishal/elite-native/wiki/NumberInput)
 - [Radio Button](https://github.com/adhikari-bishal/elite-native/wiki/Radio-Button)
 - [Text Input](https://github.com/adhikari-bishal/elite-native/wiki/Text-Input)
+- [Toggle Switch](https://github.com/adhikari-bishal/elite-native/wiki/Toggle-Switch)
 
 ## 📌 Loaders
 - [Fullscreen Loader](https://github.com/adhikari-bishal/elite-native/wiki/Full-Screen-Loader)

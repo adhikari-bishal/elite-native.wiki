@@ -6,18 +6,18 @@ A reusable, styled input field component integrated with `react-hook-form`, with
 
 ## 🔧 Props
 
-| Prop             | Type               | Required | Description                                                                  |
-|------------------|--------------------|----------|------------------------------------------------------------------------------|
-| `control`        | `any`              | ✅        | The `control` object from `react-hook-form`.                                 |
-| `name`           | `string`           | ✅        | Name of the field, used as the form key.                                     |
-| `label`          | `string`           | ❌        | Optional label displayed above the input field.                              |
-| `placeholder`    | `string`           | ❌        | Placeholder text shown in the input.                                         |
-| `validationRules`| `object`           | ❌        | Validation rules compatible with `react-hook-form`.                          |
-| `errorMessage`   | `string`           | ❌        | Default error message shown if validation fails.                             |
-| `errorColor`     | `string`           | ❌        | Color used for the error message and border (`default: colors.danger`).      |
-| `style`          | `ViewStyle`        | ❌        | Custom styles for the input container.                                       |
-| `leftContent`    | `React.ReactNode`  | ❌        | Optional content rendered on the left inside the input container.            |
-| `rightContent`   | `React.ReactNode`  | ❌        | Optional content rendered on the right inside the input container.           |
+| Prop              | Type              | Required | Description                                                             |
+|-------------------|-------------------|----------|-------------------------------------------------------------------------|
+| `control`         | `any`             | ✅        | The `control` object from `react-hook-form`.                            |
+| `name`            | `string`          | ✅        | Name of the field, used as the form key.                                |
+| `label`           | `string`          | ❌        | Optional label displayed above the input field.                         |
+| `placeholder`     | `string`          | ❌        | Placeholder text shown in the input.                                    |
+| `validationRules` | `object`          | ❌        | Validation rules compatible with `react-hook-form`.                     |
+| `errorMessage`    | `string`          | ❌        | Default error message shown if validation fails.                        |
+| `errorColor`      | `string`          | ❌        | Color used for the error message and border (`default: colors.danger`). |
+| `style`           | `ViewStyle`       | ❌        | Custom styles for the input container.                                  |
+| `leftContent`     | `React.ReactNode` | ❌        | Optional content rendered on the left inside the input container.       |
+| `rightContent`    | `React.ReactNode` | ❌        | Optional content rendered on the right inside the input container.      |
 
 ---
 
@@ -25,7 +25,7 @@ A reusable, styled input field component integrated with `react-hook-form`, with
 
 ```tsx
 import { useForm } from 'react-hook-form';
-import {TextInput} from "elite-native";
+import { TextInput } from "elite-native";
 
 export default function LoginForm() {
   const { control, handleSubmit } = useForm();
